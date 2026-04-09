@@ -1,0 +1,78 @@
+[
+  {
+    "id": "zsj0y50dmnrh4zbx",
+    "name": "TEST",
+    "phases": [
+      {
+        "id": "8zqg063mmnrh524u",
+        "label": "Den 1",
+        "title": "Nová fáze",
+        "desc": "Spoznávanie",
+        "sections": [
+          {
+            "id": "x0yp0ne7mnrh5cbb",
+            "title": "BackOffice",
+            "order": 0,
+            "subtasks": [
+              {
+                "id": "003o9wkumnrh5ga5",
+                "title": "Podpísať papiere",
+                "order": 0,
+                "links": []
+              },
+              {
+                "id": "48clabxamnrh5ks0",
+                "title": "Prevziať pracovné pomôcky",
+                "order": 1,
+                "links": []
+              }
+            ]
+          },
+          {
+            "id": "hcrpnjt8mnrh5xpx",
+            "title": "Predstaviť sa kolegom",
+            "order": 1,
+            "subtasks": [
+              {
+                "id": "pdd3pwelmnrh66kd",
+                "title": "Podať si ruky",
+                "order": 0,
+                "links": []
+              }
+            ]
+          },
+          {
+            "id": "4qzi9miemnrh6b3w",
+            "title": "Základné prístupy",
+            "order": 2,
+            "subtasks": [
+              {
+                "id": "zr0vx4b4mnrh6l8t",
+                "title": "activecollab",
+                "order": 0,
+                "links": [
+                  {
+                    "id": "dav4nybjmnrh6rh9",
+                    "label": "Odkaz",
+                    "url": ""
+                  },
+                  {
+                    "id": "3duo0qwumnrh6ted",
+                    "label": "Odkaz",
+                    "url": ""
+                  }
+                ]
+              },
+              {
+                "id": "bb4i6bx1mnrh6vqk",
+                "title": "Mergad Editor",
+                "order": 1,
+                "links": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
