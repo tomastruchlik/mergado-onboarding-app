@@ -1,0 +1,49 @@
+.card {
+  background: var(--surface);
+  border: 1.5px solid var(--b1);
+  border-radius: var(--rl);
+  padding: 18px 20px;
+  margin-bottom: 12px;
+  transition: opacity 0.3s;
+}
+
+.card.allDone {
+  opacity: 0.5;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--tx);
+}
+
+.counter {
+  font-size: 12px;
+  color: var(--tx3);
+  font-weight: 500;
+  background: var(--s2);
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+
+.subtasks {
+  display: flex;
+  flex-direction: column;
+}
+
+.subtasks > *:not(:last-child) {
+  border-bottom: 1px solid var(--b1);
+}
+
+.empty {
+  font-size: 13px;
+  color: var(--tx3);
+  padding: 8px 0;
+}

@@ -1,0 +1,113 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--bg);
+}
+
+.content {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 32px 32px;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.loading {
+  color: var(--tx3);
+  padding: 40px 0;
+  font-size: 14px;
+}
+
+.empty {
+  text-align: center;
+  padding: 64px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.emptyIcon {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.emptyTitle {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--tx);
+}
+
+.emptyDesc {
+  font-size: 14px;
+  color: var(--tx2);
+  margin-bottom: 8px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.noChecklists {
+  font-size: 13px;
+  color: var(--tx2);
+  background: var(--warnbg);
+  padding: 10px 14px;
+  border-radius: var(--r);
+}
+
+.checklistCards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.checklistCard {
+  padding: 12px 14px;
+  border: 1.5px solid var(--b1);
+  border-radius: var(--r);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.checklistCard:hover {
+  border-color: var(--ac);
+}
+
+.checklistCardSelected {
+  border-color: var(--ac);
+  background: var(--acl);
+}
+
+.checklistCardName {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--tx);
+}
+
+.checklistCardCount {
+  font-size: 12px;
+  color: var(--tx3);
+}
+
+.modalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}

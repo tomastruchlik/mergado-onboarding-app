@@ -1,0 +1,178 @@
+:root {
+  --bg: #f6f5f2;
+  --surface: #fff;
+  --s2: #eeecea;
+  --b1: rgba(0, 0, 0, 0.08);
+  --b2: rgba(0, 0, 0, 0.15);
+  --tx: #1a1a18;
+  --tx2: #6b6b67;
+  --tx3: #a09f99;
+  --ac: #1a8c5e;
+  --acl: #e0f4ec;
+  --acd: #0d6344;
+  --red: #c94d28;
+  --redbg: #faeae4;
+  --warn: #a06b10;
+  --warnbg: #fdf3e3;
+  --r: 9px;
+  --rl: 13px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: var(--bg);
+  color: var(--tx);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100%;
+}
+
+a {
+  color: var(--ac);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 14px;
+}
+
+input,
+textarea,
+select {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--tx);
+}
+
+/* Utility classes */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: var(--r);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+  border: none;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.btn-primary {
+  background: var(--ac);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--acd);
+}
+
+.btn-secondary {
+  background: var(--s2);
+  color: var(--tx);
+}
+
+.btn-secondary:hover {
+  background: var(--b1);
+}
+
+.btn-danger {
+  background: var(--redbg);
+  color: var(--red);
+}
+
+.btn-danger:hover {
+  background: #f0cfc6;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--tx2);
+  padding: 6px 10px;
+}
+
+.btn-ghost:hover {
+  background: var(--b1);
+  color: var(--tx);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+input[type='text'],
+input[type='password'],
+input[type='url'],
+select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1.5px solid var(--b1);
+  border-radius: var(--r);
+  background: var(--surface);
+  color: var(--tx);
+  font-size: 14px;
+  transition: border-color 0.15s;
+  outline: none;
+}
+
+input[type='text']:focus,
+input[type='password']:focus,
+input[type='url']:focus,
+select:focus {
+  border-color: var(--ac);
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--tx2);
+  margin-bottom: 5px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--tx);
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--tx);
+}
+
+h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--tx);
+}

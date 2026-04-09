@@ -1,0 +1,261 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.loadingPage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--tx3);
+  font-size: 14px;
+}
+
+.main {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--bg);
+}
+
+.content {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 32px;
+}
+
+.header {
+  background: var(--surface);
+  border: 1.5px solid var(--b1);
+  border-radius: var(--rl);
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.publicLinkRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.publicLinkLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--tx3);
+  white-space: nowrap;
+}
+
+.publicLinkUrl {
+  font-size: 12px;
+  color: var(--tx2);
+  font-family: 'DM Mono', monospace;
+  background: var(--s2);
+  padding: 4px 8px;
+  border-radius: var(--r);
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.headerActions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.profileEdit {
+  margin-bottom: 20px;
+}
+
+.editRow {
+  margin-bottom: 4px;
+}
+
+.empName {
+  font-size: 22px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 4px;
+}
+
+.empPosition {
+  font-size: 15px;
+  color: var(--tx2);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.editBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--tx3);
+  font-size: 14px;
+  padding: 3px 6px;
+  border-radius: var(--r);
+  transition: background 0.12s;
+}
+
+.editBtn:hover {
+  background: var(--s2);
+  color: var(--tx);
+}
+
+.inlineEdit input {
+  font-size: 15px;
+  padding: 6px 10px;
+  border-radius: var(--r);
+  border: 1.5px solid var(--ac);
+  outline: none;
+}
+
+/* Stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.statCard {
+  background: var(--surface);
+  border: 1.5px solid var(--b1);
+  border-radius: var(--rl);
+  padding: 16px 20px;
+  text-align: center;
+}
+
+.statValue {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ac);
+  margin-bottom: 4px;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: var(--tx3);
+  font-weight: 500;
+}
+
+/* Phase */
+.phase {
+  background: var(--surface);
+  border: 1.5px solid var(--b1);
+  border-radius: var(--rl);
+  padding: 24px;
+}
+
+.phaseTopRow {
+  margin-bottom: 6px;
+}
+
+.phaseCounter {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--tx3);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.phaseTitle {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.phaseDesc {
+  font-size: 14px;
+  color: var(--tx2);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.sections {
+  margin-bottom: 20px;
+}
+
+.phaseNav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--b1);
+}
+
+.phaseCounter2 {
+  font-size: 13px;
+  color: var(--tx3);
+  font-weight: 500;
+}
+
+.noPhase {
+  background: var(--surface);
+  border: 1.5px solid var(--b1);
+  border-radius: var(--rl);
+  padding: 40px;
+  text-align: center;
+  color: var(--tx3);
+  font-size: 14px;
+}
+
+/* Checklist modal */
+.checklistList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.checklistOption {
+  padding: 12px 14px;
+  border: 1.5px solid var(--b1);
+  border-radius: var(--r);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.checklistOption:hover {
+  border-color: var(--ac);
+}
+
+.checklistOptionActive {
+  border-color: var(--ac);
+  background: var(--acl);
+}
+
+.checklistOptionName {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.activeBadge {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--acd);
+  background: var(--acl);
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+
+.changeWarning {
+  font-size: 12px;
+  color: var(--warn);
+  background: var(--warnbg);
+  padding: 8px 12px;
+  border-radius: var(--r);
+}
