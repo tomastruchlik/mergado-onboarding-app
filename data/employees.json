@@ -1,11 +1,13 @@
 [
   {
     "id": "xccxatgimnrh7jlg",
-    "name": "Testan Testovič",
+    "name": "Testan TestoviÄ",
     "position": "QA",
     "checklistId": "zsj0y50dmnrh4zbx",
     "publicToken": "cp1ye9xlvkqstxqa50a3o",
-    "checked": {},
+    "checked": {
+      "003o9wkumnrh5ga5": true
+    },
     "createdAt": "2026-04-09T12:51:36.052Z"
   }
 ]
